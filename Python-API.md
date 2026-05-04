@@ -44,6 +44,9 @@ for d in result.dom:
 
 for b in result.browser:
     print(f"[BROWSER XSS CONFIRMED] {b.parameter} @ {b.url}")
+
+for s in result.stored:
+    print(f"[{'CONFIRMED' if s.confirmed else 'STORED'}] {s.parameter} injected @ {s.inject_url} → found @ {s.revisit_url}")
 ```
 
 ## ScanOptions reference
