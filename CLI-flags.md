@@ -18,6 +18,7 @@
 | `--max-depth N` | Max crawl depth (default: 3) |
 | `--exclude PATTERN` | Regex of URLs to skip (repeatable) |
 | `--inject-headers HEADER` | Header names to test for XSS reflection (repeatable) |
+| `--test-stored` | Test for stored XSS — injects payloads into surfaces and revisits pages to detect rendering |
 | `-o FILE` | Write JSON results to file |
 | `--json` | Print raw JSON to stdout |
 | `-q` | Quiet — suppress all output except errors |
