@@ -48,7 +48,7 @@ Run with **no arguments** to launch the interactive wizard.
 ## What it finds
 
 | Capability | Details |
-|---|---|
+| --- | --- |
 | **Reflected XSS** | Unique probe markers, context detection, context-aware payloads |
 | **Confirmed Browser XSS** | Headless Chromium intercepts `alert()` / `confirm()` — no false positives |
 | **DOM XSS** | Static source-to-sink analysis — 28 sources, 43 sinks, no browser needed |
@@ -58,21 +58,13 @@ Run with **no arguments** to launch the interactive wizard.
 | **SPA / hash-route support** | Discovers `#/path?param=` invisible to HTTP-layer scanners |
 | **28 HTML/JS contexts** | `html_body`, `attr_*`, `script_string/bare/template`, `event_handler`, `url_attr`, `css`, `html_comment`, Angular/Vue templates + more |
 | **WAF fingerprinting** | Cloudflare, Akamai, Imperva, AWS WAF, ModSecurity, Sucuri, F5 BIG-IP, Barracuda, Wordfence, FortiWeb |
-| **WAF evasion** | 10 transforms: case mixing, HTML encode, Unicode escape, double URL encode, chunked tags, null byte, newline inject, comment break, backtick attr, CSS expression |
+| **WAF evasion** | 12 transforms: case mixing, HTML encode, Unicode escape, double URL encode, chunked tags, null byte, newline inject, comment break, backtick attr, CSS expression, String.fromCharCode, unescape() |
 | **CORS misconfiguration** | Dynamic reflection, bypass patterns, credential exposure |
 | **Prototype pollution** | Parameter-based prototype pollution payload injection |
 | **DOM clobbering** | Payloads targeting clobberable DOM properties |
 | **Clickjacking** | Missing/misconfigured `X-Frame-Options` and `frame-ancestors` |
 | **Open redirect** | Parameter-based redirect detection |
 | **Vulnerable libraries** | Known CVEs in detected client-side JS libraries |
-
----
-
-## Wiki pages
-
-- [CLI Flags Reference](CLI-flags)
-- [Browser Engine](Browser-engine)
-- [Python API](Python-API)
 
 ---
 
