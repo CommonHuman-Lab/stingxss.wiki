@@ -1,10 +1,10 @@
-The **StingXSS Fire Range** is a deliberately vulnerable Flask app that ships with [OctoRig](https://github.com/CommonHuman-Lab/OctoRig) (lab slot 8). It provides injectable endpoints that the scanner is verified against on every change.
+The **StingXSS Fire Range** is a deliberately vulnerable Flask app that ships with [OctoRig](https://github.com/CommonHuman-Lab/OctoRig). It provides injectable endpoints that the scanner is verified against on every change.
 
 ## Starting the lab
 
 ```bash
 # Start Fire Range (OctoRig required)
-./octorig.sh start 8
+./octorig.sh start StingXSS
 ```
 
 ## Running the scanner against it
